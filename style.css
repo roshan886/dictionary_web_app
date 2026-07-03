@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100%;
+    padding: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0b0b0b;
+    color: #fff;
+}
+
+.container {
+    margin: 12vh auto;
+    width: 500px;
+
+    background: #121212;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow:
+        0 0 25px rgba(255, 215, 0, 0.08),
+        0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #7b00ff;
+    font-weight: 600;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.search-box {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 1em;
+    border: none;
+    width: 50%;
+    outline: none;
+    border-radius: 1em;
+    background: #1c1c1c;
+    color: white;
+    font-size: 1em;
+}
+
+.search-box input::placeholder {
+    color: #888;
+}
+
+.search-box button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #1a079b, #7b00ff);
+    color: #111;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.search-box button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.result {
+    margin-top: 25px;
+}
+
+.word {
+   background: #1a1a1a;
+    padding: 1rem;
+    border-radius: 14px;
+
+    margin-bottom: 12px;
+    border-left: 4px solid #7b00ff;
+}
+
+.word h2 {
+    color:  #7b00ff;
+}
+
+.word span {
+    color: #bdbdbd;
+}
+
+.meaning-box {
+    background: #1a1a1a;
+    padding: 1rem;
+    border-radius: 14px;
+
+    margin-bottom: 12px;
+   border-left: 4px solid #7b00ff;
+}
+
+.meaning-box h3 {
+    color: #7b00ff;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.meaning-box p {
+    color: #d4d4d4;
+    line-height: 1.6;
+}
